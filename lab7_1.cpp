@@ -14,7 +14,7 @@ int main(){
     for (char digit : password){
         if(digit == '7'){
             count++;
-        }else{
+        }else{   ooooo
             if(count == 3) good = true;
             count = 0;
         }
